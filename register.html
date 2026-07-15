@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduPress - Login / Register</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="./Login-Page/assets/stylesheet/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Exo:wght@100..900&family=Jost:ital,wght@0,100..900;1,100..900&family=Poppins&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="site-container header-wrapper">
+            <div class="brand-logo">
+                <img src="./Login-Page/assets/images/LOGO.png" alt="EduPress Logo">
+            </div>
+            <nav class="main-navigation">
+                <ul class="nav-links">
+                    <li><a href="./index.html" class="nav-item ">Home</a></li>
+                    <li class="nav-item"><a href="./courses.html" class="nav-item">courses</a></li>
+                    <li class="nav-item"><a href="./blog.html" class="nav-item">Blog</a></li>
+                    <li class="nav-item">Page <i class="fa-solid fa-angle-down" style="color: rgb(0, 0, 0);"></i></li>
+                    <li class="nav-item">Premium Theme</li>
+                </ul>
+            </nav>
+            <div class="user-actions">
+                <button class="login-btn"><a href="./register.html" class="auth-link nav-item active">Login / Register</a></button>
+                <button class="search-trigger" aria-label="Search">
+                    <span class="search-icon"><img src="./Login-Page/assets/images/Search.png" alt="search icon"></span>
+                </button>
+            </div>
+            <div class="mobile-menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+    <div class="breadcrumb-area">
+        <div class="site-container">
+            <p class="breadcrumb-links"><a href="./../Home-Page/index.html">Homepage</a> <i
+                    class="fa-solid fa-chevron-right" style="color: #9d9d9d;"></i> <span>Login / Register</span></p>
+        </div>
+    </div>
+    <main class="main-content">
+        <div class="global-container forms-wrapper">
+
+            <div class="auth-card card1">
+                <h2>Login</h2>
+                <form>
+                    <div class="input-group">
+                        <input type="text" placeholder="Email or username*" required>
+                    </div>
+                    <div class="input-group password-group">
+                        <input type="password" placeholder="Password*" required>
+                        <span class="toggle-password"><i class="fa-solid fa-eye" style="color: #9d9d9d;"></i></span>
+                    </div>
+                    <div class="form-options">
+                        <label class="remember-me">
+                            <input type="checkbox">
+                            <span>Remember me</span>
+                        </label>
+                    </div>
+                    <button type="submit" class="btn-submit">Login</button>
+                    <a href="#" class="lost-password">Lost your password?</a>
+                </form>
+            </div>
+
+            <div class="auth-card">
+                <h2>Register</h2>
+                <form>
+                    <div class="input-group">
+                        <input type="email" placeholder="Email*" required>
+                    </div>
+                    <div class="input-group">
+                        <input type="text" placeholder="Username*" required>
+                    </div>
+                    <div class="input-group password-group">
+                        <input type="password" placeholder="Password*" required>
+                        <span class="toggle-password"><i class="fa-solid fa-eye" style="color: #9d9d9d;"></i></span>
+                    </div>
+                    <div class="input-group password-group">
+                        <input type="password" placeholder="Confirm Password*" required>
+                        <span class="toggle-password"><i class="fa-solid fa-eye" style="color: #9d9d9d;"></i></span>
+                    </div>
+                    <button type="submit" class="btn-submit">Register</button>
+                </form>
+            </div>
+
+        </div>
+    </main>
+    <footer class="site-footer">
+        <div class="site-container footer-layout-grid">
+            <div class="footer-column-brand">
+                <img src="./Login-Page/assets/images/LOGO.png" alt="footer logo" class="footer-logo-img">
+                <p class="brand-summary">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                    incididunt ut labore et dolore magna aliqua.</p>
+            </div>
+            <div class="footer-column-links">
+                <h4 class="footer-column-title">GET HELP</h4>
+                <ul class="footer-links-list">
+                    <li>Contact Us</li>
+                    <li>Latest Articles</li>
+                    <li>FAQ</li>
+                </ul>
+            </div>
+            <div class="footer-column-links">
+                <h4 class="footer-column-title">PROGRAMS</h4>
+                <ul class="footer-links-list">
+                    <li>Art & Design</li>
+                    <li class="accent-color-text">Business</li>
+                    <li>IT & Software</li>
+                    <li>Languages</li>
+                    <li>Programming</li>
+                </ul>
+            </div>
+            <div class="footer-column-links">
+                <h4 class="footer-column-title">CONTACT US</h4>
+                <p class="contact-detail-line">Address: 2321 New Design St, Lorem Ipsum10 Hudson Yards, USA</p>
+                <p class="contact-detail-line">Tel: + (123) 2500-567-8988</p>
+                <p class="contact-detail-line">Mail: supportlms@gmail.com</p>
+                <div class="social-links-row">
+                    <a href="https://facebook.com/" class="social-icon-item"><i class="fa-brands fa-facebook-f"
+                            style="color: #555555;"></i></a>
+                    <a href="https://pinterest.com/" class="social-icon-item"><i class="fa-brands fa-pinterest-p"
+                            style="color: #ff782d;"></i></a>
+                    <a href="https://twitter.com/" class="social-icon-item"><i class="fa-brands fa-x-twitter"
+                            style="color: #555555;"></i></a>
+                    <a href="https://instargram.com/" class="social-icon-item"><i class="fa-brands fa-square-instagram"
+                            style="color: #555555;"></i></a>
+                    <a href="https://www.youtube.com/" class="social-icon-item"><i class="fa-brands fa-youtube"
+                            style="color: #555555;"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-copyright-bar">
+            <p>Copyright © 2024 LearnPress LMS | Powered by ThimPress</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>

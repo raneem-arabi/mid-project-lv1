@@ -1,0 +1,871 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+li {
+    text-decoration: none;
+    color: inherit;
+    transition: all 0.25s ease-in-out;
+    cursor: pointer;
+    font-family: "Exo", sans-serif;
+    font-weight: 800;
+    font-style: SemiBold;
+    line-height: 120%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    text-transform: capitalize;
+}
+
+ul {
+    list-style: none;
+
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.site-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+.section-space {
+    padding: 75px 0;
+}
+
+.core-btn {
+    display: inline-block;
+    padding: 12px 30px;
+    border-radius: 30px;
+    font-weight: 600;
+    font-size: 14px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.primary-btn {
+    font-family: "Jost", sans-serif;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 18px;
+    color: #FFFFFF;
+    line-height: 150%;
+    text-transform: capitalize;
+    background-color: #FF782D;
+    border: none;
+}
+
+.outline-btn {
+    background-color: transparent;
+    border: 2px solid #9D9D9D;
+    color: #000000;
+    font-family: "Jost", sans-serif;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 150%;
+    text-transform: capitalize;
+
+}
+
+.outline-btn:hover {
+    background-color: #ff663b;
+    color: #ffffff;
+}
+
+.light-outline-btn {
+    font-family: "Jost", sans-serif;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 18px;
+    line-height: 150%;
+    text-transform: capitalize;
+    background-color: transparent;
+    border: 1px solid #FF782D;
+    color: #FF782D
+}
+
+.light-outline-btn:hover {
+    background-color: #ff663b;
+    color: #ffffff;
+}
+
+.block-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 45px;
+}
+
+.block-title {
+    font-family: "Exo", sans-serif;
+    font-size: 32px;
+    line-height: 120%;
+    text-transform: capitalize;
+    color: #000000;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.block-subtitle {
+    font-family: "Jost", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 150%;
+    color: #555555;
+}
+
+.site-header {
+    background-color: #ffffff;
+    border-bottom: 1px solid #f5f5f5;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+.header-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 85px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 28px;
+}
+
+.nav-item {
+    text-decoration: none;
+    font-weight: 500;
+    color: #000000;
+    font-size: 15px;
+}
+
+.nav-item.active,
+.nav-item:hover {
+    background-color: #F5F5F5;
+    color: #FF782D;
+}
+
+.user-actions {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+.login-btn{
+border: none;
+}
+.auth-link:hover{
+        color: #FF782D;
+
+}
+.auth-link {
+    color:#000000;
+    text-decoration: none;
+    background-color: #ffffff;
+    border: none;
+    font-family: "Jost", sans-serif;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 18px;
+    line-height: 150%;
+    text-transform: capitalize;
+    cursor: pointer;
+}
+
+.search-trigger {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.search-icon {
+    color: #FF782D;
+
+}
+
+.mobile-menu-toggle {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+}
+
+.mobile-menu-toggle span {
+    width: 24px;
+    height: 2px;
+    background-color: #111111;
+}
+
+.hero-block {
+    width: 100%;
+    /* min-height: 100vh; */
+    background-image: url("../images/heroBg.png");
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    padding: 50px 0px;
+}
+
+.hero-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.hero-text-content {
+    margin-top: 140px;
+    margin-bottom: 157px;
+    flex: 1;
+    max-width: 520px;
+}
+
+.hero-title {
+    font-family: "Exo", sans-serif;
+    font-weight: 600;
+    font-size: 48px;
+    line-height: 120%;
+    text-transform: capitalize;
+    line-height: 1.25;
+    margin-bottom: 18px;
+    font-weight: 700;
+}
+
+.hero-description {
+    font-family: "Jost", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 150%;
+    color: #555555;
+    margin-bottom: 28px;
+}
+
+.categories-layout-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.cat-item-card {
+    background-color: #ffffff;
+    border: 3px solid #f6f6f6;
+    border-radius: 12px;
+    padding: 35px 20px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cat-item-card:hover {
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.103);
+    transform: translateY(-4px);
+}
+
+.cat-item-card.highlighted-card {
+    border: 1px #EAEAEA;
+    box-shadow: 0 12px 35px rgba(6, 6, 6, 0.08);
+}
+
+.cat-icon-wrapper {
+    width: 75px;
+    height: 75px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 18px auto;
+    font-size: 24px;
+
+}
+
+.cat-item-title {
+    font-family: "Exo", sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 120%;
+    text-transform: capitalize;
+    color: #000000;
+    margin-bottom: 6px;
+}
+
+.cat-item-count {
+    font-family: "Jost", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 150%;
+    color: #555555;
+}
+
+.courses-layout-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.course-item-card {
+    background-color: #ffffff;
+    border-radius: 20px;
+    border: 1px solid #efefef;
+    overflow: hidden;
+    position: relative;
+    transition: box-shadow 0.3s ease;
+}
+
+.course-item-card:hover {
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.06);
+}
+
+.card-image-area {
+    position: relative;
+}
+
+.card-tag {
+    font-family: "Jost", sans-serif;
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background-color: #000000;
+    color: #ffffff;
+    padding: 4px 14px;
+    border-radius: 8px;
+    font-weight: 400;
+    font-style: Medium;
+    font-size: 16px;
+    line-height: 150%;
+
+}
+
+.card-image-area img {
+    width: 100%;
+}
+
+.card-details-area {
+    padding: 24px;
+}
+
+.course-meta-author {
+    font-family: "Jost", sans-serif;
+    font-size: 16px;
+    color: #555555;
+    margin-bottom: 8px;
+}
+
+.author-name {
+    font-family: "Jost", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    vertical-align: middle;
+    color: #000000;
+}
+
+.course-main-title {
+    font-family: "Exo", sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 120%;
+    text-transform: capitalize;
+    color: #000000;
+    margin-bottom: 15px;
+}
+
+.course-stats-row {
+    font-family: "Jost", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    display: flex;
+    gap: 18px;
+    color: #555555;
+    border-bottom: 1px solid #f0f0f0;
+    padding-bottom: 14px;
+    margin-bottom: 14px;
+
+}
+
+.stat-info {
+    gap: 10px;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+
+.course-pricing-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.price-box {
+    font-family: "Jost", sans-serif;
+    font-weight: 400;
+    font-style: Medium;
+    font-size: 18px;
+    line-height: 150%;
+    text-transform: capitalize;
+    color: #55BE24;
+    font-weight: 500;
+}
+
+.discount-price {
+    font-family: "Jost", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 150%;
+    vertical-align: middle;
+    text-decoration: line-through;
+    color: #9D9D9D;
+    margin-right: 6px;
+}
+
+.action-view-link {
+    border: none;
+    background-color: #ffffff;
+    font-family: "Jost", sans-serif;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 18px;
+    line-height: 150%;
+    text-align: right;
+    vertical-align: middle;
+    text-transform: capitalize;
+    color: #000000;
+    cursor: pointer;
+}
+
+.marketing-banner-block {
+    padding: 30px 0;
+}
+
+.marketing-box-wrapper {
+    background-image: url("../images/bg.png");
+
+    border-radius: 16px;
+    padding: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.marketing-info {
+    max-width: 520px;
+}
+
+.marketing-tag {
+    font-family: "Exo", sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 120%;
+    text-transform: capitalize;
+
+    color: #555555;
+}
+
+.marketing-heading {
+    font-family: "Exo", sans-serif;
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 120%;
+    text-transform: capitalize;
+
+    color: #000000;
+    margin: 8px 0 14px 0;
+}
+
+.marketing-desc {
+    font-family: "Jost", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 150%;
+
+    color: #555555;
+    margin-bottom: 24px;
+}
+
+
+.metrics-layout-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.metric-single-box {
+    background-color: #F5F5F5;
+    padding: 60px 15px;
+    border-radius: 12px;
+    text-align: center;
+    gap: 15px;
+}
+
+.metric-number {
+    font-family: "Exo", sans-serif;
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 120%;
+    text-transform: capitalize;
+    color: #FF782D;
+    margin-bottom: 4px;
+}
+
+.metric-label {
+    font-family: "Jost", sans-serif;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 18px;
+    line-height: 150%;
+    text-transform: capitalize;
+    color: #000000;
+}
+
+.growth-layout-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 100px;
+}
+
+.growth-visual-side,
+.growth-info-side {
+    gap: 40px;
+
+}
+
+.growth-title {
+    font-family: "Exo", sans-serif;
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 120%;
+    text-transform: capitalize;
+
+    color: #000000;
+    line-height: 1.3;
+    margin-bottom: 18px;
+}
+
+.growth-text {
+    font-family: "Jost", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 150%;
+    color: #555555;
+    margin-bottom: 24px;
+}
+
+.growth-perks-list {
+    /* display: grid; */
+    /* grid-template-columns: 1fr 1fr; */
+    gap: 14px;
+    margin-bottom: 30px;
+}
+
+.growth-perks-list li {
+    font-family: "Jost", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 250%;
+    vertical-align: middle;
+    color: #222222;
+}
+
+.perk-bullet {
+    color: #10b981;
+    font-weight: 700;
+    margin-right: 6px;
+}
+
+
+.call-to-action-block {
+    /* padding: 50px 0 100px */
+}
+
+.cta-banner-wrapper {
+    padding: 60px 20px 60px 20px;
+    background-image: url("../images/academy.png");
+    border-radius: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.cta-heading-side {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.cta-icon-avatar {
+    width: 120;
+    height: 120;
+    gap: 10px;
+    border-radius: 60px;
+    padding-right: 30px;
+    padding-left: 30px;
+
+}
+
+.cta-heading-title {
+    font-family: "Exo", sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 120%;
+    text-transform: capitalize;
+    font-size: 22px;
+    color: #000000;
+}
+
+.cta-buttons-side {
+    display: flex;
+    gap: 14px;
+}
+
+.site-footer {
+    background-color: #F5F5F5;
+    padding: 40px 0 25px 0;
+    margin-top: 60px;
+    border-top: 1px solid #eeeeee;
+}
+
+.footer-layout-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 2fr;
+    gap: 35px;
+    margin-bottom: 50px;
+}
+
+.footer-column-brand .footer-logo-img {
+    margin-bottom: 18px;
+}
+
+.brand-summary {
+    font-family: "Jost", sans-serif;
+
+    font-size: 18px;
+    line-height: 150%;
+    letter-spacing: 0%;
+
+    color: #555555;
+}
+
+.footer-column-title {
+    font-family: "Exo", sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 120%;
+    text-transform: capitalize;
+    color: #000000;
+    margin-bottom: 22px;
+    font-weight: 600;
+}
+
+.footer-links-list li {
+    font-family: "Jost", sans-serif;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 18px;
+    line-height: 250%;
+    text-transform: capitalize;
+    color: #555555;
+
+}
+
+
+
+.footer-links-list li:hover,
+.accent-color-text {
+    color: #ff663b !important;
+}
+
+.contact-detail-line {
+    font-family: "Jost", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    color: #555555;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+
+.social-links-row {
+    display: flex;
+    gap: 5px;
+    margin-top: 15px;
+}
+
+.social-icon-item {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    justify-content: center;
+}
+
+.footer-copyright-bar {
+    font-family: "Jost", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 150%;
+    padding-top: 25px;
+    text-align: center;
+    color: #777777;
+}
+
+
+@media (max-width: 1024px) {
+    .categories-layout-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .courses-layout-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-layout-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .site-container {
+        padding: 0 20px;
+    }
+
+    .section-space {
+        padding: 50px 0;
+    }
+
+
+    .header-wrapper {
+        flex-direction: row;
+        justify-content: space-between;
+        height: 70px;
+    }
+
+    .main-navigation,
+    .user-actions {
+        display: none;
+    }
+
+    .mobile-menu-toggle {
+        display: flex;
+    }
+
+    .hero-wrapper {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .hero-title {
+        font-size: 32px;
+    }
+
+    .hero-graphic-content {
+        justify-content: center;
+        width: 100%;
+    }
+
+    .hero-graphic-content img {
+        margin: 0 auto;
+        max-width: 85%;
+    }
+
+    .block-header {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 15px;
+    }
+
+    .categories-layout-grid {
+        grid-template-columns: 1fr;
+        max-width: 320px;
+        margin: 0 auto;
+    }
+
+    .courses-layout-grid {
+        grid-template-columns: 1fr;
+        max-width: 360px;
+        margin: 0 auto;
+    }
+
+
+    .marketing-box-wrapper {
+        flex-direction: column;
+        text-align: center;
+        padding: 35px 20px;
+        gap: 25px;
+    }
+
+    .marketing-heading {
+        font-size: 26px;
+    }
+
+    .metrics-layout-grid {
+        grid-template-columns: 1fr;
+        max-width: 300px;
+        margin: 0 auto;
+    }
+
+
+    .growth-layout-wrapper {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .growth-perks-list {
+        grid-template-columns: 1fr;/ text-align: left;
+        display: inline-block;
+        margin: 0 auto 25px auto;
+    }
+
+    .growth-perks-list li {
+        margin-bottom: 8px;
+    }
+
+
+    .cta-banner-wrapper {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+        padding: 30px 20px;
+    }
+
+    .cta-heading-side {
+        flex-direction: column;
+    }
+
+    .cta-buttons-side {
+        flex-direction: column;
+        width: 100%;
+        gap: 10px;
+    }
+
+    .cta-buttons-side .core-btn {
+        width: 100%;
+    }
+
+
+    .footer-layout-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .social-links-row {
+        justify-content: center;
+    }
+}
